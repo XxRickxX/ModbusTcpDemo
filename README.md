@@ -6,6 +6,14 @@ A lightweight Modbus TCP **Server + Client** simulator built in C# / .NET (WinFo
 
 ---
 
+## Demo
+
+![demo](asset/demo.gif)
+
+*(Start server → auto-connect → toggle a coil → simulator flips values → log panel updates in real time)*
+
+---
+
 ## Background
 
 During field integration and commissioning of automated systems, engineers routinely need to simulate or inspect Modbus TCP I/O — verifying that a PLC, robot controller, or fleet-management system correctly reads and writes coils/registers before the real hardware is wired up. Commercial tools like *Modbus Poll* cover part of this, but they're a separate application disconnected from the rest of the integration toolchain, and can't be adapted or extended to a project's specific workflow.
@@ -132,12 +140,6 @@ Or open `ModbusTcpDemo.sln` in Visual Studio, right-click `ModbusTcpDemo.UI` →
 5. (Optional) Check **"Enable File Logging"** to persist all log events to `LOG/log.txt`.
 6. (Optional) Connect an external tool like Modbus Poll to the same address to see both clients stay in sync.
 7. Click **■ Stop Server** to cleanly tear down both the server and the client connection.
-
-## Demo
-
-![demo](asset/demo.gif)
-
-*(Start server → auto-connect → toggle a coil → simulator flips values → log panel updates in real time)*
 
 ## License
 
