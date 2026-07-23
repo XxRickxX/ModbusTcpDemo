@@ -70,8 +70,8 @@ ModbusTcpDemo/
 │       ├── MainForm.Designer.cs         # Control layout & styling
 │       ├── Program.cs                   # Entry point
 │       └── log4net.config              # File logging configuration
-├── docs/
-│   └── screenshots/
+├── asset/
+│   └── demo.gif
 ├── CLAUDE.md
 ├── README.md
 └── LICENSE
@@ -135,7 +135,7 @@ Or open `ModbusTcpDemo.sln` in Visual Studio, right-click `ModbusTcpDemo.UI` →
 
 ## Demo
 
-![demo](docs/screenshots/demo.gif)
+![demo](asset/demo.gif)
 
 *(Start server → auto-connect → toggle a coil → simulator flips values → log panel updates in real time)*
 
